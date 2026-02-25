@@ -1,0 +1,49 @@
+{
+  "name": "sql2odata-cli",
+  "version": "0.0.3",
+  "description": "Translate SQL statements into OData v4 query syntax from the command line",
+  "type": "module",
+  "main": "./lib/translator.js",
+  "bin": {
+    "sql2odata": "./bin/sql2odata.js"
+  },
+  "keywords": [
+    "sql",
+    "odata",
+    "translator",
+    "converter",
+    "cli",
+    "query",
+    "REST",
+    "API",
+    "SAP",
+    "OData v4"
+  ],
+  "author": {
+    "name": "Ulrich Waldmann",
+    "email": "moonraker@magenta.de"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/moonraker46/sql2odata-cli.git"
+  },
+  "homepage": "https://github.com/moonraker46/sql2odata-cli#readme",
+  "bugs": {
+    "url": "https://github.com/moonraker46/sql2odata-cli/issues"
+  },
+  "files": [
+    "bin/",
+    "lib/",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "dependencies": {
+    "chalk": "^5.4.1",
+    "clipboardy": "^4.0.0",
+    "commander": "^13.1.0"
+  }
+}
